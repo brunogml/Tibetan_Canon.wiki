@@ -1,4 +1,3 @@
-# Collections
 ## Cone Kanjur
 E-texts produced with BDRC-MonlamAI OCR application ([here](https://github.com/buda-base/tibetan-ocr-app)) [Model: Woodblock-Stacks]
 ## Derge Kanjur 
